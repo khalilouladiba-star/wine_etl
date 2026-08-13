@@ -81,9 +81,29 @@ wine_etl/
 └── LICENSE
 ```
 
-## Résultats des requêtes d'exploration (exemple)
+## Résultats des requêtes d'exploration
 
-*(À compléter avec vos propres résultats après exécution sur Neon.)*
+Requêtes exécutées directement sur Neon via `run_exploration_queries(engine)`.
 
-- Alcool moyen par niveau de qualité (`wine_quality_red`)
-- Nombre d'échantillons et alcool moyen par cépage (`wine`)
+### Alcool moyen par niveau de qualité (`wine_quality_red`)
+
+| Qualité | Alcool moyen |
+| --- | --- |
+| 3 | 9.96 |
+| 4 | 10.27 |
+| 5 | 9.89 |
+| 6 | 10.66 |
+| 7 | 11.49 |
+| 8 | 12.16 |
+
+On observe une tendance claire : plus la qualité perçue est élevée, plus le taux d'alcool moyen augmente.
+
+### Nombre d'échantillons et alcool moyen par cépage (`wine`)
+
+| Classe (cépage) | Échantillons | Alcool moyen |
+| --- | --- | --- |
+| 1 | 59 | 13.74 |
+| 2 | 71 | 12.28 |
+| 3 | 48 | 13.15 |
+
+Le cépage 1 présente le taux d'alcool moyen le plus élevé, suivi du cépage 3, puis du cépage 2.
