@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wine_etl"
+version = "0.1.0"
+description = "Pipeline ETL (Extract, Transform, Load) pour les datasets UCI Wine et Wine Quality, avec chargement dans Neon (PostgreSQL)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Votre Nom" }
+]
+dependencies = [
+    "pandas>=1.5",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+wine-etl = "wine_etl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
